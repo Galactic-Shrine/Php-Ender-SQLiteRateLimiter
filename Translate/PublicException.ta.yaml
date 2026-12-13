@@ -1,0 +1,2 @@
+ender.rate_limit.storage_busy: "The rate limit cannot be written while another operation is in progress.தொடர்ந்து படிக்கவும்."
+ender.rate_limit.storage_incompatible: "தேர்ந்தெடுக்கப்பட்ட சேமிப்பு பயன்படுத்த முடியாது."

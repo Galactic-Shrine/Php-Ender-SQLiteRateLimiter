@@ -1,0 +1,4 @@
+{
+  "ender.rate_limit.storage_busy": "다른 작업이 진행 중입니다 동안 작성할 수 없습니다.",
+  "ender.rate_limit.storage_incompatible": "해당 이용 후기에 달린 코멘트가 없습니다."
+}

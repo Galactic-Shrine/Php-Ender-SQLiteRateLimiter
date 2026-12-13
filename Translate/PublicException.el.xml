@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.rate_limit.storage_busy">Ο περιοριστής τιμών δεν μπορεί να γράψει ενώ μια άλλη λειτουργία βρίσκεται σε εξέλιξη.</text>
+  <text key="ender.rate_limit.storage_incompatible">Ο περιοριστής τιμών δεν μπορεί να χρησιμοποιήσει την επιλεγμένη αποθήκευση.</text>
+</translations>

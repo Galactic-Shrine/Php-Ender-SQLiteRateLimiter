@@ -1,0 +1,2 @@
+ender.rate_limit.storage_busy: "Kufizuesi i normës nuk mund të shkruajë ndërsa një tjetër operacion është në proces."
+ender.rate_limit.storage_incompatible: "Limituesi i normës nuk mund të përdorë magazinën e zgjedhur."

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="lo" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.rate_limit.storage_busy" xml:space="preserve"><source>The rate limiter cannot write while another operation is in progress.</source><target>ລະຫັດການຝຶກອົບຮົມແມ່ນບໍ່ສາມາດບັນທຶກໃນເວລາທີ່ການຝຶກອົບຮົມອື່ນໆໄດ້ຖືກນໍາໃຊ້.</target></trans-unit>
+      <trans-unit id="ender.rate_limit.storage_incompatible" xml:space="preserve"><source>The rate limiter cannot use the selected storage.</source><target>ລະຫັດການປິ່ນປົວແມ່ນບໍ່ສາມາດນໍາໃຊ້ການປິ່ນປົວການປິ່ນປົວ.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,2 @@
+ender.rate_limit.storage_busy: "レートリミッターは、別の操作が進行中であっても書き込みできません。"
+ender.rate_limit.storage_incompatible: "レートリミッタは、選択したストレージを使用することはできません。"

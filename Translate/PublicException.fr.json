@@ -1,0 +1,4 @@
+{
+  "ender.rate_limit.storage_busy": "Le limiteur de débit ne peut pas écrire pendant une autre opération.",
+  "ender.rate_limit.storage_incompatible": "Le limiteur de débit ne peut pas utiliser le stockage sélectionné."
+}

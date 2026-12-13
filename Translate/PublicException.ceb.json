@@ -1,0 +1,4 @@
+{
+  "ender.rate_limit.storage_busy": "Ang rate limiter mao ang wala sa napulo sa panahon sa usa ka operasyon mao ang pag-aaral.",
+  "ender.rate_limit.storage_incompatible": "Ang rate limiter mao ang usa ka selected storage."
+}

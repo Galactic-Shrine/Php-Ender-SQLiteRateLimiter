@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.rate_limit.storage_busy">De rate-limiter is no te skriuwen as in oare operaasje is yn ferging.</text>
+  <text key="ender.rate_limit.storage_incompatible">De rate-limiter kinne no de selektearre opslag brûke.</text>
+</translations>

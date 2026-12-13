@@ -1,0 +1,4 @@
+{
+  "ender.rate_limit.storage_busy": "The rate limit can't write while another operation is in progress.",
+  "ender.rate_limit.storage_incompatible": "The rate limit can't use the selected storage."
+}

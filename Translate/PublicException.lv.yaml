@@ -1,0 +1,2 @@
+ender.rate_limit.storage_busy: "Frekvences ierobežotājs nevar rakstīt, kamēr notiek cita operācija."
+ender.rate_limit.storage_incompatible: "Frekvences ierobežotājs nevar izmantot izvēlēto atmiņu."

@@ -1,0 +1,2 @@
+ender.rate_limit.storage_busy: "Normos ribotuvas negali rašyti, kol vyksta kita operacija."
+ender.rate_limit.storage_incompatible: "Trintuvas negali naudoti pasirinktos saugyklos."

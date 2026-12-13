@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.rate_limit.storage_busy">A sebességkorlátozó nem tud írni, amíg egy másik művelet folyamatban van.</text>
+  <text key="ender.rate_limit.storage_incompatible">A sebességkorlátozó nem tudja használni a kiválasztott tárolót.</text>
+</translations>

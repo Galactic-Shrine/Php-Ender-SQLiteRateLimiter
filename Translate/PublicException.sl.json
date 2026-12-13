@@ -1,0 +1,4 @@
+{
+  "ender.rate_limit.storage_busy": "Meja hitrosti ne more pisati, medtem ko poteka druga operacija.",
+  "ender.rate_limit.storage_incompatible": "Omejitev hitrosti ne more uporabiti izbranega skladišča."
+}

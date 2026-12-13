@@ -1,0 +1,4 @@
+{
+  "ender.rate_limit.storage_busy": "Rate limiter kan ikke skrive, mens en anden operation er i gang.",
+  "ender.rate_limit.storage_incompatible": "Hastighedsbegrænseren kan ikke bruge den valgte lagerplads."
+}

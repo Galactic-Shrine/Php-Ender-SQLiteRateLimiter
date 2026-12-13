@@ -1,0 +1,2 @@
+ender.rate_limit.storage_busy: "Obmedzovač rýchlosti nemôže písať, kým prebieha ďalšia operácia."
+ender.rate_limit.storage_incompatible: "Obmedzovač rýchlosti nemôže použiť vybrané úložisko."

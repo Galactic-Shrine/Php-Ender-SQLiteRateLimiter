@@ -1,0 +1,4 @@
+{
+  "ender.rate_limit.storage_busy": "Ograničenje stope ne može se napisati dok je druga operacija u tijeku.",
+  "ender.rate_limit.storage_incompatible": "Ogranič stope ne može koristiti odabrano skladištenje."
+}

@@ -1,0 +1,2 @@
+ender.rate_limit.storage_busy: "दर सीमा लिहिता येत नाही तर दुसरी ऑपरेशन प्रगती करीत आहे."
+ender.rate_limit.storage_incompatible: "दर सीमा निर्धारित भंडारण वापरू शकत नाही."

@@ -1,0 +1,4 @@
+{
+  "ender.rate_limit.storage_busy": "Hægt er að skrifa hættirinn meðan önnur vinnu er á leiðinni.",
+  "ender.rate_limit.storage_incompatible": "Hægt er ekki að nota valda lagræði."
+}

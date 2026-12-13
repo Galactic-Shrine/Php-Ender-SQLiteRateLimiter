@@ -1,0 +1,4 @@
+{
+  "ender.rate_limit.storage_busy": "Ogranicznik kursowy nie może pisać, podczas gdy inna operacja jest w toku.",
+  "ender.rate_limit.storage_incompatible": "Ogranicznik kursowy nie może używać wybranej pamięci masowej."
+}

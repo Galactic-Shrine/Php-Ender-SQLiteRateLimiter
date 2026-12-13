@@ -1,0 +1,4 @@
+{
+  "ender.rate_limit.storage_busy": "Pembatas tingkat kefana tidak dapat menulis sementara operasi lain sedang berlangsung.",
+  "ender.rate_limit.storage_incompatible": "Pembatas kadar penyakit tidak dapat menggunakan penyimpanan yang dipilih."
+}

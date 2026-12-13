@@ -1,0 +1,2 @@
+ender.rate_limit.storage_busy: "Limiter tingkat tidak dapat menulis sementara operasi lain sedang berlangsung."
+ender.rate_limit.storage_incompatible: "Limiter tingkat tidak dapat menggunakan penyimpanan yang dipilih."

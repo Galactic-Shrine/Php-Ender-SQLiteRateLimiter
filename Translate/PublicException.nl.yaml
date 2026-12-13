@@ -1,0 +1,2 @@
+ender.rate_limit.storage_busy: "De rate limiter kan niet schrijven terwijl er een andere bewerking aan de gang is."
+ender.rate_limit.storage_incompatible: "De snelheid limiter kan de geselecteerde opslag niet gebruiken."

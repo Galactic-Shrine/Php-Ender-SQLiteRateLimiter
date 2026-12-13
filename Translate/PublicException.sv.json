@@ -1,0 +1,4 @@
+{
+  "ender.rate_limit.storage_busy": "Räntebegränsningen kan inte skriva medan en annan operation pågår.",
+  "ender.rate_limit.storage_incompatible": "Räntebegränsningen kan inte använda den valda lagringen."
+}

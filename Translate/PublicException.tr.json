@@ -1,0 +1,4 @@
+{
+  "ender.rate_limit.storage_busy": "Oran limiter, başka bir operasyon devam ederken yazamaz.",
+  "ender.rate_limit.storage_incompatible": "Oran limiter seçilmiş depolamayı kullanamaz."
+}

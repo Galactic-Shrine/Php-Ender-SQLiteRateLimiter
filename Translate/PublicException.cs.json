@@ -1,0 +1,4 @@
+{
+  "ender.rate_limit.storage_busy": "Omezovač rychlosti nemůže psát, když probíhá další operace.",
+  "ender.rate_limit.storage_incompatible": "Omezovač rychlosti nemůže použít zvolené úložiště."
+}

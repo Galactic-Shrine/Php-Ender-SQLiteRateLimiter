@@ -1,0 +1,4 @@
+{
+  "ender.rate_limit.storage_busy": "Limitatorul de rate nu poate scrie în timp ce o altă operațiune este în curs.",
+  "ender.rate_limit.storage_incompatible": "Limitatorul de rate nu poate utiliza depozitul selectat."
+}

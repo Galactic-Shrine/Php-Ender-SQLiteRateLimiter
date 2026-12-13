@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="bn" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.rate_limit.storage_busy" xml:space="preserve"><source>The rate limiter cannot write while another operation is in progress.</source><target>নির্ধারিত সীমা বৃদ্ধি করা সম্ভব নয় কারণ একটি পৃথক কর্ম বর্তমানে চলছে ।</target></trans-unit>
+      <trans-unit id="ender.rate_limit.storage_incompatible" xml:space="preserve"><source>The rate limiter cannot use the selected storage.</source><target>নির্বাচিত সংগ্রহস্থলের সীমা ব্যবহার করা যাবে না।</target></trans-unit>
+    </body>
+  </file>
+</xliff>

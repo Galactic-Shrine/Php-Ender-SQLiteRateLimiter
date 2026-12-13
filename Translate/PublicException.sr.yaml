@@ -1,0 +1,2 @@
+ender.rate_limit.storage_busy: "Ограничење стопе не може да се напише док је друга операција у току."
+ender.rate_limit.storage_incompatible: "Ограничник стопе не може користити одабрано складиштење."

@@ -1,0 +1,4 @@
+{
+  "ender.rate_limit.storage_busy": "Die tariefgrens kan nie geskryf word nie, terwyl 'n ander operasie voortkom.",
+  "ender.rate_limit.storage_incompatible": "Die tariefgrens kan nie die geselekte opslag gebruik nie."
+}

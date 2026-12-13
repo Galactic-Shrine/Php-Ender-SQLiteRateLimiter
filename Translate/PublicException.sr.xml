@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.rate_limit.storage_busy">Ограничење стопе не може да се напише док је друга операција у току.</text>
+  <text key="ender.rate_limit.storage_incompatible">Ограничник стопе не може користити одабрано складиштење.</text>
+</translations>

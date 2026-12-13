@@ -1,0 +1,2 @@
+ender.rate_limit.storage_busy: "当另一个操作正在进行时, 速率限制器无法写入。"
+ender.rate_limit.storage_incompatible: "速率限制器无法使用所选的存储。"

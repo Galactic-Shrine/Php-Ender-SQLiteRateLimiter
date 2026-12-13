@@ -1,0 +1,2 @@
+ender.rate_limit.storage_busy: "Maksunrajoitin ei voi kirjoittaa, kun toinen operaatio on käynnissä."
+ender.rate_limit.storage_incompatible: "Nopeudenrajoitin ei voi käyttää valittua tallennustilaa."

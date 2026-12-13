@@ -1,0 +1,2 @@
+ender.rate_limit.storage_busy: "El limitador de tarifas no puede escribir mientras está en marcha otra operación."
+ender.rate_limit.storage_incompatible: "El limitador de tarifas no puede utilizar el almacenamiento seleccionado."

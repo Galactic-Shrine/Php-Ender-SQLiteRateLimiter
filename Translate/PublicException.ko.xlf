@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ko" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.rate_limit.storage_busy" xml:space="preserve"><source>The rate limiter cannot write while another operation is in progress.</source><target>다른 작업이 진행 중입니다 동안 작성할 수 없습니다.</target></trans-unit>
+      <trans-unit id="ender.rate_limit.storage_incompatible" xml:space="preserve"><source>The rate limiter cannot use the selected storage.</source><target>해당 이용 후기에 달린 코멘트가 없습니다.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

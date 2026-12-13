@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="lg" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.rate_limit.storage_busy" xml:space="preserve"><source>The rate limiter cannot write while another operation is in progress.</source><target>The rate limit is not writing while another operations is in progress. (kuku) Kuku: Kuku: Kuku: Kuku: Kuku: Kuku: Kuku: Kuku: Kuku: Kuku: Kuku: Kuku</target></trans-unit>
+      <trans-unit id="ender.rate_limit.storage_incompatible" xml:space="preserve"><source>The rate limiter cannot use the selected storage.</source><target>Tuba Tuba Tuba Tuba Tuba Tuba Tuba Tuba Tuba</target></trans-unit>
+    </body>
+  </file>
+</xliff>

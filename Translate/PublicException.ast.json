@@ -1,0 +1,4 @@
+{
+  "ender.rate_limit.storage_busy": "El límitu de la tasa nun puede escribir ente que otra operación ye en cursu.",
+  "ender.rate_limit.storage_incompatible": "El límitu de la tasa nun puede utilizar el almacenamientu escollíu."
+}

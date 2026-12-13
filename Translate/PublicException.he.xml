@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.rate_limit.storage_busy">המגביל של הריבית אינו יכול לכתוב בעוד שפעולה נוספת היא התקדמות.</text>
+  <text key="ender.rate_limit.storage_incompatible">הגבלת הריבית אינה יכולה להשתמש באחסון שנבחר.</text>
+</translations>

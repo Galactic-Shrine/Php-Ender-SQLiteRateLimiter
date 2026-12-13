@@ -1,0 +1,2 @@
+ender.rate_limit.storage_busy: "המגביל של הריבית אינו יכול לכתוב בעוד שפעולה נוספת היא התקדמות."
+ender.rate_limit.storage_incompatible: "הגבלת הריבית אינה יכולה להשתמש באחסון שנבחר."

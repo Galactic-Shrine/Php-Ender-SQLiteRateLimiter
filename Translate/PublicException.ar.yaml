@@ -1,0 +1,2 @@
+ender.rate_limit.storage_busy: "ولا يمكن أن يكتب الحد الأقصى للمعدلات بينما تجري عملية أخرى."
+ender.rate_limit.storage_incompatible: "لا يمكن لمحدّد السعر أن يستخدم المخزن المختار."

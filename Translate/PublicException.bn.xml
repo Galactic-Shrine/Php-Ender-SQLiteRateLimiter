@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.rate_limit.storage_busy">নির্ধারিত সীমা বৃদ্ধি করা সম্ভব নয় কারণ একটি পৃথক কর্ম বর্তমানে চলছে ।</text>
+  <text key="ender.rate_limit.storage_incompatible">নির্বাচিত সংগ্রহস্থলের সীমা ব্যবহার করা যাবে না।</text>
+</translations>

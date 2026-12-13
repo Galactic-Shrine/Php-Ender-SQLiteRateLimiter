@@ -1,0 +1,4 @@
+{
+  "ender.rate_limit.storage_busy": "O límite de velocidade non se pode escribir mentres que outra operación está en curso.",
+  "ender.rate_limit.storage_incompatible": "O límite de velocidade non pode utilizar o almacenamento seleccionado."
+}

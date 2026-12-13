@@ -1,0 +1,4 @@
+{
+  "ender.rate_limit.storage_busy": "A sebességkorlátozó nem tud írni, amíg egy másik művelet folyamatban van.",
+  "ender.rate_limit.storage_incompatible": "A sebességkorlátozó nem tudja használni a kiválasztott tárolót."
+}

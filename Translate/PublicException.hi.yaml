@@ -1,0 +1,2 @@
+ender.rate_limit.storage_busy: "रेट लिमिटर को नहीं लिखा जा सकता है जबकि दूसरा ऑपरेशन प्रगति पर है।"
+ender.rate_limit.storage_incompatible: "रेट लिमिटर चयनित स्टोरेज का उपयोग नहीं कर सकता है।"

@@ -1,0 +1,4 @@
+{
+  "ender.rate_limit.storage_busy": "Người giới hạn tốc độ không thể ghi khi đang thực hiện một thao tác khác.",
+  "ender.rate_limit.storage_incompatible": "Giới hạn tốc độ không thể sử dụng kho đã chọn."
+}

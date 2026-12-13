@@ -1,0 +1,4 @@
+{
+  "ender.rate_limit.storage_busy": "Ratch limiteren kan ikke skrive mens en annen operasjon er i gang.",
+  "ender.rate_limit.storage_incompatible": "Prisbegrenseren kan ikke bruke den valgte lagringen."
+}

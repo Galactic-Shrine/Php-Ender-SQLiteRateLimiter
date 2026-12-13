@@ -1,0 +1,4 @@
+{
+  "ender.rate_limit.storage_busy": "Kiirusepiiraja ei saa kirjutada, kui teine toiming on pooleli.",
+  "ender.rate_limit.storage_incompatible": "Kiirusepiiraja ei saa kasutada valitud salvestusruumi."
+}

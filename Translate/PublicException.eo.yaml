@@ -1,0 +1,2 @@
+ender.rate_limit.storage_busy: "La interezlimiganto ne povas skribi dum alia operacio estas en progreso."
+ender.rate_limit.storage_incompatible: "La interezlimiganto ne povas uzi la elektitan stokadon."

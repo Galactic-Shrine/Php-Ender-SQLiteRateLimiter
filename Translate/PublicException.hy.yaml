@@ -1,0 +1,2 @@
+ender.rate_limit.storage_busy: "Ժամանակը չպետք է գրել, երբ այլ գործընթացը շարունակվում է:"
+ender.rate_limit.storage_incompatible: "Ժամանակը չպետք է օգտագործվի ընտրված սենյակում։"

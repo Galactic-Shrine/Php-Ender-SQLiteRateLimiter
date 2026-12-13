@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace GalacticShrine\Ender\Bridge\SQLiteRateLimiter;
 
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
 use GalacticShrine\Ender\RateLimiter\RateLimitDecision;
 use GalacticShrine\Ender\RateLimiter\Storage\AttemptStorageInterface;
 use PDO;
@@ -15,7 +16,14 @@ final class SqliteAttemptStorage implements AttemptStorageInterface
     public function __construct(private readonly PDO $Database)
     {
         if ($Database->getAttribute(PDO::ATTR_DRIVER_NAME) !== 'sqlite') {
-            throw new \InvalidArgumentException('SQLite PDO connection required.');
+            $Exception = new \InvalidArgumentException('SQLite PDO connection required.');
+            if (class_exists(ExceptionMessages::class)) {
+                ExceptionMessages::Attach(
+                    $Exception,
+                    'ender.rate_limit.storage_incompatible',
+                );
+            }
+            throw $Exception;
         }
         $Database->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
         $Database->exec('PRAGMA busy_timeout = 5000');
@@ -30,7 +38,14 @@ final class SqliteAttemptStorage implements AttemptStorageInterface
     public function Consume(string $Key, int $Limit, int $WindowSeconds, int $Now): RateLimitDecision
     {
         if ($this->Database->inTransaction()) {
-            throw new \LogicException('Rate limiter manages its own SQLite transactions.');
+            $Exception = new \LogicException('Rate limiter manages its own SQLite transactions.');
+            if (class_exists(ExceptionMessages::class)) {
+                ExceptionMessages::Attach(
+                    $Exception,
+                    'ender.rate_limit.storage_busy',
+                );
+            }
+            throw $Exception;
         }
         $this->Database->exec('BEGIN IMMEDIATE');
         try {

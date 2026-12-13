@@ -1,0 +1,2 @@
+ender.rate_limit.storage_busy: "Der Ratenbegrenzer kann nicht schreiben, während eine andere Operation im Gange ist."
+ender.rate_limit.storage_incompatible: "Der Ratenbegrenzer kann den ausgewählten Speicher nicht verwenden."

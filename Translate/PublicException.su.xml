@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.rate_limit.storage_busy">Limiter rate teu bisa ditulis nalika operasi séjén nu ngembang.</text>
+  <text key="ender.rate_limit.storage_incompatible">LIMIT Rate teu bisa ngagunakeun penyimpanan pilihan.</text>
+</translations>

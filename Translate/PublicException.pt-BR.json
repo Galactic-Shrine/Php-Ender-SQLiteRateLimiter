@@ -1,0 +1,4 @@
+{
+  "ender.rate_limit.storage_busy": "O limitador de taxa não pode escrever enquanto outra operação está em andamento.",
+  "ender.rate_limit.storage_incompatible": "O limitador de taxa não pode usar o armazenamento selecionado."
+}

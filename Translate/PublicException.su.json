@@ -1,0 +1,4 @@
+{
+  "ender.rate_limit.storage_busy": "Limiter rate teu bisa ditulis nalika operasi séjén nu ngembang.",
+  "ender.rate_limit.storage_incompatible": "LIMIT Rate teu bisa ngagunakeun penyimpanan pilihan."
+}
